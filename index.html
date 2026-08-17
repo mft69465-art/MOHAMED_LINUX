@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOHAMED_LINUX | PS4 Linux</title>
+  <style>
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Arial,Tahoma,sans-serif;
+      background:#050505;
+      color:#fff;
+      line-height:1.8;
+    }
+    a{text-decoration:none;color:inherit}
+    .hero{
+      min-height:72vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:50px 20px;
+      background:
+        radial-gradient(circle at top,#202020 0,#0b0b0b 42%,#050505 75%);
+    }
+    .box{max-width:900px;width:100%}
+    .logo{
+      width:110px;height:110px;margin:0 auto 20px;
+      border-radius:28px;
+      display:flex;align-items:center;justify-content:center;
+      font-size:52px;
+      background:linear-gradient(145deg,#1f1f1f,#080808);
+      border:1px solid #333;
+      box-shadow:0 0 35px #000;
+    }
+    h1{font-size:clamp(34px,8vw,70px);margin:0 0 8px}
+    .sub{color:#aaa;font-size:18px;margin-bottom:28px}
+    .buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+    .btn{
+      padding:12px 22px;border-radius:14px;
+      border:1px solid #333;background:#111;
+      transition:.2s;
+    }
+    .btn:hover{transform:translateY(-2px);background:#1d1d1d}
+    .primary{background:#fff;color:#000;border-color:#fff}
+    nav{
+      position:sticky;top:0;z-index:10;
+      background:rgba(5,5,5,.92);
+      backdrop-filter:blur(10px);
+      border-bottom:1px solid #222;
+      padding:12px;
+      text-align:center;
+    }
+    nav a{margin:0 10px;color:#bbb}
+    nav a:hover{color:#fff}
+    section{max-width:1000px;margin:auto;padding:65px 20px}
+    .title{text-align:center;margin-bottom:35px}
+    .title h2{font-size:32px;margin:0 0 5px}
+    .title p{color:#888;margin:0}
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:18px;
+    }
+    .card{
+      background:#0d0d0d;
+      border:1px solid #242424;
+      border-radius:18px;
+      padding:25px;
+    }
+    .icon{font-size:34px}
+    .card h3{margin:8px 0}
+    .card p{color:#aaa}
+    .download{
+      display:block;
+      margin-top:15px;
+      text-align:center;
+      padding:11px;
+      border-radius:12px;
+      background:#fff;
+      color:#000;
+      font-weight:bold;
+    }
+    .notice{
+      background:#0d0d0d;
+      border:1px solid #292929;
+      border-radius:18px;
+      padding:25px;
+      color:#ccc;
+    }
+    footer{
+      border-top:1px solid #222;
+      text-align:center;
+      padding:35px 20px;
+      color:#777;
+    }
+    .social{font-size:18px;color:#fff}
+    @media(max-width:600px){
+      nav a{display:inline-block;margin:3px 7px}
+      section{padding:50px 15px}
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="box">
+      <div class="logo">🐧</div>
+      <h1>MOHAMED_LINUX</h1>
+      <div class="sub">⚡ شروحات Linux على PS4 ⚡</div>
+
+      <div class="buttons">
+        <a class="btn primary" href="#downloads">📥 تحميل الملفات</a>
+        <a class="btn" href="shurahot.html">📖 الشروحات</a>
+        <a class="btn" href="#contact">📱 تواصل معي</a>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#">🏠 الرئيسية</a>
+    <a href="#downloads">📥 التحميل</a>
+    <a href="shurahot.html">📖 الشروحات</a>
+    <a href="#contact">📱 تواصل معي</a>
+  </nav>
+
+  <section id="downloads">
+    <div class="title">
+      <h2>📥 تحميل ملفات Linux</h2>
+      <p>جميع الملفات في مكان واحد</p>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <div class="icon">🐧</div>
+        <h3>PS4 Linux</h3>
+        <p>ملفات تشغيل Linux لجهاز PS4.</p>
+        <a class="download" href="#">تحميل الملفات</a>
+      </div>
+
+      <div class="card">
+        <div class="icon">⚡</div>
+        <h3>Payloads</h3>
+        <p>ملفات Payloads المستخدمة مع الشرح.</p>
+        <a class="download" href="#">تحميل Payloads</a>
+      </div>
+
+      <div class="card">
+        <div class="icon">🛠️</div>
+        <h3>الأدوات</h3>
+        <p>روابط الأدوات والملفات المساعدة.</p>
+        <a class="download" href="#">تحميل الأدوات</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="title">
+      <h2>🚀 البدء</h2>
+      <p>ابدأ من الشرح ثم حمّل الملفات المطلوبة</p>
+    </div>
+
+    <div class="notice">
+      <h3>📌 قبل البدء</h3>
+      <p>
+        اقرأ الشرح كاملًا وتأكد من أن الملفات وإصدار النظام مناسب لجهازك.
+        لا تستخدم ملفًا غير مخصص لجهازك.
+      </p>
+      <a class="download" href="shurahot.html">فتح الشرح 📖</a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="title">
+      <h2>📱 تواصل معي</h2>
+      <p>تابعني على TikTok</p>
+    </div>
+
+    <div class="card" style="text-align:center">
+      <div class="icon">🎵</div>
+      <h3>TikTok</h3>
+      <p class="social">@mft692836yhw</p>
+      <a class="download"
+         href="https://www.tiktok.com/@mft692836yhw"
+         target="_blank" rel="noopener">
+        فتح حساب TikTok
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <div>⚡ MOHAMED_LINUX ⚡</div>
+    <div>جميع الحقوق محفوظة © 2026</div>
+  </footer>
+
+</body>
+</html>
